@@ -1,2 +1,2 @@
-VERSION = v.0.5.2.1p
+VERSION = v.0.8.0.10p
 LINK = https://sunsigne.itch.io/reversedrebecca
